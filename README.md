@@ -3,7 +3,7 @@
 This repository contains a Lean 4 formalization of the arguments of the paper
 
 > V. Gautam, V. Venken, M. Yamazaki and M. Zhang,
-> *Emergent Spacetime as Emergent Type III₁: A Free-Fermion Study* (arXiv number to be added).
+> *Emergent Spacetime as Emergent Type III₁: A Free-Fermion Study* ([arXiv:2612.41915 [hep-th]](https://arxiv.org/abs/2612.41915)).
 
 The aim is to machine-check the arguments that are specific to the paper.
 Standard theorems of operator algebra theory are not proved here; they
